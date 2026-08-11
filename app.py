@@ -292,7 +292,7 @@ st.markdown("""
         color: #94A3B8;
     }
 </style>
-""", unsafe_allow_dict_reposts=True, unsafe_allow_html=True)
+""", unsafe_allow_html=True)
 
 # Initialize Session State
 if 'cart' not in st.session_state:
