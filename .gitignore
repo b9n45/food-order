@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+food_ordering.db
+.streamlit/
